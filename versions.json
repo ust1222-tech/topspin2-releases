@@ -2,6 +2,17 @@
  "app": "TopSpin2",
  "versions": [
   {
+   "version": "1.0.0",
+   "date": "2026-12-16T22:28:40.923Z",
+   "notes": {
+    "ru": "Версия 1.0 — большое обновление.\n• Новый дизайн: темы, строка состояния, страницы на всю ширину, масштаб страницы.\n• Новые страницы: «Журнал сессий» с разбором результата, «Утечки», «Бейджи» игроков, вкладка «Все руки», фильтр рук по линиям, размерам ставок и стекам, дерево решений.\n• HUD: один HUD на все столы, Playground (стопка и мозаика), перетаскивание и растягивание блоков прямо на столе, кнопки включения и замка, скрытие под окнами клиента и после вылета, блоки «Игрок против меня», HUD из TopSpin 1.\n• Виджет сессии: сжимается сильнее и перестраивает плитки, cEV за турнир в фишках, подсветка регрейта по среднему за 30 дней, таймер останавливается через 3 минуты после последнего стола.\n• Игроки: «Встречались за период» (даты и руки за период), PFR из HUD в таблице.\n• Winamax: EV€ по калькулятору Overdrive и ΔPoolEV на Главной; калькулятор берёт все сыгранные лимиты.\n• Заставка запуска с вашим ником и сетью; поддержка проекта донатом.\n• Большие базы: импорт и страницы считаются по частям в фоне, без зависаний.\n• Повторный запуск открывает уже запущенное окно, а не вторую копию.",
+    "en": "Version 1.0 — a big update.\n• New design: themes, status line, full-width pages, page zoom.\n• New pages: Session log with result breakdown, Leaks, player Badges, an All hands tab, a hand filter by lines, bet sizes and stacks, a decision tree.\n• HUD: one HUD for all tables, Playground (stack and mosaic), drag and resize blocks right on the table, power and lock buttons, hiding under client windows and after busting, “Player vs me” blocks, HUDs from TopSpin 1.\n• Session widget: shrinks further and regroups its tiles, cEV per tournament in chips, reg rate tint against the 30-day average, the timer stops 3 minutes after the last table.\n• Players: “Met in a period” (dates and hands in the period), the HUD PFR in the table.\n• Winamax: EV€ from the Overdrive calculator and ΔPoolEV on Home; the calculator takes all played limits.\n• Startup splash with your nick and network; supporting the project with a donation.\n• Huge databases: import and pages are computed in slices in the background, without freezes.\n• Launching again opens the running window instead of a second copy."
+   },
+   "url": "https://github.com/ust1222-tech/topspin2-releases/releases/download/v1.0.0/TopSpin2-Setup-1.0.0.exe",
+   "size": 111357324,
+   "sha256": "bea5855e50e64ae6b308c9eb2e342946b662631ae219825c106aa857d1c1e09f"
+  },
+  {
    "version": "0.3.0",
    "date": "2026-11-25T10:41:55.229Z",
    "notes": {
