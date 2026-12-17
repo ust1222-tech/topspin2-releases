@@ -2,6 +2,17 @@
  "app": "TopSpin2",
  "versions": [
   {
+   "version": "1.0.7",
+   "date": "2026-12-17T22:27:44.841Z",
+   "notes": {
+    "ru": "Исправления импорта.\n• Большие выгрузки (например, из PokerTracker 4 — по 10 000 раздач в файле) импортируются частями и больше не зависают на «0 из N файлов».\n• Код разблокировки: понятная подсказка, если код скопирован не целиком или с ошибкой; кавычки и точка вокруг кода не мешают.",
+    "en": "Import fixes.\n• Large exports (e.g. from PokerTracker 4, 10,000 hands per file) are imported in parts and no longer get stuck at “0 of N files”.\n• Unlock code: a clear hint when the code was copied partly or with a typo; quotes and a dot around the code are ignored."
+   },
+   "url": "https://github.com/ust1222-tech/topspin2-releases/releases/download/v1.0.7/TopSpin2-Setup-1.0.7.exe",
+   "size": 111455864,
+   "sha256": "11fe34b454bf41cf31d34325a71ff2357beadb054cc85eaa93daecad621130c7"
+  },
+  {
    "version": "1.0.6",
    "date": "2026-12-17T18:43:40.562Z",
    "notes": {
