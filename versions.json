@@ -2,6 +2,17 @@
  "app": "TopSpin2",
  "versions": [
   {
+   "version": "1.0.2",
+   "date": "2026-12-17T16:08:52.843Z",
+   "notes": {
+    "ru": "Сеть iPoker (RedStar и другие скины), турниры Twister.\n• Третья сеть в переключателе: своя база, настройки и HUD, как у Winamax и GG.\n• Импорт XML-историй клиента iPoker, живой импорт по ходу турнира; уровни с анте учитываются везде — в раздачах, банках, статах и EV.\n• Множители и призы Twister — по таблицам сети.\n• HUD на столах iPoker — только статичный: правила сети запрещают позиционный и динамический HUD, бейджи и автоматические цветные метки, поэтому в базе iPoker они выключены и в редакторе HUD.\n• Кнопки и блоки HUD на столах iPoker откликаются на нажатия, активный стол больше не прячет свой HUD.\n• Кнопка «Поддержка» в верхней панели — сервер TopSpin в Discord.",
+    "en": "iPoker network (RedStar and other skins), Twister tournaments.\n• A third network in the switch: its own database, settings and HUD, like Winamax and GG.\n• Import of iPoker client XML histories, live import during a tournament; levels with ante are counted everywhere — hands, pots, stats and EV.\n• Twister multipliers and prizes follow the network's tables.\n• The HUD on iPoker tables is static only: network rules forbid positional and dynamic HUD, badges and automatic colour markers, so they are turned off in an iPoker database, in the HUD editor too.\n• HUD buttons and blocks on iPoker tables respond to clicks; the active table no longer hides its own HUD.\n• The Support button in the top bar opens the TopSpin Discord server."
+   },
+   "url": "https://github.com/ust1222-tech/topspin2-releases/releases/download/v1.0.2/TopSpin2-Setup-1.0.2.exe",
+   "size": 111467450,
+   "sha256": "0b1206bcf0d2a6877a3d70fa13cca86d1a515eeabbf880b2aa00b78e68976a21"
+  },
+  {
    "version": "1.0.1",
    "date": "2026-12-17T10:52:49.295Z",
    "notes": {
