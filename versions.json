@@ -2,6 +2,17 @@
  "app": "TopSpin2",
  "versions": [
   {
+   "version": "1.0.6",
+   "date": "2026-12-17T18:43:40.562Z",
+   "notes": {
+    "ru": "Исправление.\n• «Свои даты» в выборе периода: календарь открывается сразу внутри окна периода, без полос прокрутки; после выбора второй даты окно закрывается.",
+    "en": "Fix.\n• “Custom dates” in the period picker: the calendar opens right inside the period window, without scrollbars; the window closes after the second date is picked."
+   },
+   "url": "https://github.com/ust1222-tech/topspin2-releases/releases/download/v1.0.6/TopSpin2-Setup-1.0.6.exe",
+   "size": 111462675,
+   "sha256": "3f22fc744e62f3f222342f3c2585f62de1b3978f48776c2082539fb0f4e3c35b"
+  },
+  {
    "version": "1.0.5",
    "date": "2026-12-17T18:24:48.701Z",
    "notes": {
