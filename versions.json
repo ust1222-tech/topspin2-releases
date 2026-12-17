@@ -2,6 +2,17 @@
  "app": "TopSpin2",
  "versions": [
   {
+   "version": "1.0.1",
+   "date": "2026-12-17T10:52:49.295Z",
+   "notes": {
+    "ru": "Сеть GGPoker (Spin & Gold).\n• Переключатель сети Winamax / GG в верхней панели: у каждой сети своя база, настройки, алиасы, бейджи и HUD.\n• Импорт раздач и сводок GG, в том числе из zip-архивов и вложенных папок; без сводок спины считаются по раздачам.\n• EV$ и ΔEV для GG — по таблицам множителей Spin & Gold и комиссии 7 %; суммы в долларах.\n• Если запущен клиент GG, TopSpin 2 не открывается, а при его запуске сразу закрывается с сохранением.\n• Установщик: сначала выбор языка, чёткие шрифты, новый вид, ярлык на рабочем столе по выбору.\n• Экран загрузки: плавное появление и номер версии.",
+    "en": "GGPoker network (Spin & Gold).\n• Winamax / GG network switch in the top bar: each network has its own base, settings, aliases, badges and HUD.\n• Import of GG hand histories and summaries, including zip archives and nested folders; without summaries spins are counted from hands.\n• EV$ and ΔEV for GG use the Spin & Gold multiplier tables and the 7% fee; amounts in dollars.\n• If a GG client is running, TopSpin 2 does not start, and it closes at once (saving everything) when a GG client starts.\n• Installer: language choice first, sharp fonts, new look, optional desktop shortcut.\n• Splash screen: fade-in and version number."
+   },
+   "url": "https://github.com/ust1222-tech/topspin2-releases/releases/download/v1.0.1/TopSpin2-Setup-1.0.1.exe",
+   "size": 111475905,
+   "sha256": "64c5d612a4c51c6f616d4249e33b55a9d33332b92d9001124e6659991db8704d"
+  },
+  {
    "version": "1.0.0",
    "date": "2026-12-16T22:28:40.923Z",
    "notes": {
