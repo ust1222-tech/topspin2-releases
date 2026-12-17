@@ -2,6 +2,17 @@
  "app": "TopSpin2",
  "versions": [
   {
+   "version": "1.0.3",
+   "date": "2026-12-17T17:19:33.325Z",
+   "notes": {
+    "ru": "Исправление.\n• Окно «Что нового» после обновления показывается в главном окне программы и закрывается; в реплеере оно больше не появляется.",
+    "en": "Fix.\n• The “What's new” window after an update now shows in the main program window and closes; it no longer appears in the replayer."
+   },
+   "url": "https://github.com/ust1222-tech/topspin2-releases/releases/download/v1.0.3/TopSpin2-Setup-1.0.3.exe",
+   "size": 111470238,
+   "sha256": "261887c1ea53f8d178d277e1b8d919486e83d0d2d3d4707120ce46eb0940083e"
+  },
+  {
    "version": "1.0.2",
    "date": "2026-12-17T16:08:52.843Z",
    "notes": {
