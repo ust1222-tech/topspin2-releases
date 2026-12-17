@@ -2,6 +2,17 @@
  "app": "TopSpin2",
  "versions": [
   {
+   "version": "1.0.4",
+   "date": "2026-12-17T17:56:24.159Z",
+   "notes": {
+    "ru": "Импорт архивов Winamax из других программ.\n• Сводки турниров из экспорта PokerTracker 4 («T#… - Summary.txt») вместе с его выгрузкой раздач: место и выигрыш берутся по вашему нику из раздач.\n• Архивы Hand2Note 3 (файлы раздач вида «Expresso Nitro(…)#0.txt») и Hand2Note 4.\n• Архивы SpinSensei; пустые файлы в архиве пропускаются без ошибок.",
+    "en": "Import of Winamax archives from other programs.\n• Tournament summaries from a PokerTracker 4 export (“T#… - Summary.txt”) together with its hand export: place and winnings are taken for your nickname from the hands.\n• Hand2Note 3 archives (hand files like “Expresso Nitro(…)#0.txt”) and Hand2Note 4.\n• SpinSensei archives; empty files in an archive are skipped without errors."
+   },
+   "url": "https://github.com/ust1222-tech/topspin2-releases/releases/download/v1.0.4/TopSpin2-Setup-1.0.4.exe",
+   "size": 111444812,
+   "sha256": "c1b5332d147179de83e375e7b21b999ddaaadd2ca4999fd99cdf32b2ebfa0819"
+  },
+  {
    "version": "1.0.3",
    "date": "2026-12-17T17:19:33.325Z",
    "notes": {
