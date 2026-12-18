@@ -2,6 +2,17 @@
  "app": "TopSpin2",
  "versions": [
   {
+   "version": "1.0.8",
+   "date": "2026-12-18T11:31:00.077Z",
+   "notes": {
+    "ru": "Отчёт «По дням» и исправления HUD.\n• Отчёты: готовый отчёт «По дням» — руки, спины, ChipEV, EV ББ/100, выигрыш и основные статы за каждый день, итог внизу.\n• HUD рядом с WinamaxCaption: окна Caption больше не принимаются за столы — HUD не мерцает при мультитейблинге и показывается на одиночном столе.\n• Два монитора один над другим: HUD столов стопки, которые не на экране, больше не появляется на верхнем мониторе и не висит после закрытия клиента.\n• Если над блоком HUD лежит окно другой программы, при наведении HUD поднимается выше.\n• Данные программы снова хранятся в папке «TopSpin 2»: перенос из «TopSpin 2 Dev» — сам, при первом запуске.",
+    "en": "“By day” report and HUD fixes.\n• Reports: a ready-made “By day” report — hands, spins, ChipEV, EV BB/100, winnings and the main stats for each day, with a total row.\n• HUD next to WinamaxCaption: Caption windows are no longer taken for tables — the HUD no longer flickers while multitabling and shows on a single table.\n• Two monitors one above the other: HUDs of stacked tables that are not on screen no longer show up on the upper monitor or stay after the client is closed.\n• If another program's window lies over a HUD block, the HUD rises above it on hover.\n• Program data is kept in the “TopSpin 2” folder again: it moves from “TopSpin 2 Dev” by itself on the first start."
+   },
+   "url": "https://github.com/ust1222-tech/topspin2-releases/releases/download/v1.0.8/TopSpin2-Setup-1.0.8.exe",
+   "size": 111489654,
+   "sha256": "38639b3d5ee3d9ad14b3163057ef1553da78e1c73a1fddec3d3c1490459b7ad5"
+  },
+  {
    "version": "1.0.7",
    "date": "2026-12-17T22:27:44.841Z",
    "notes": {
