@@ -2,6 +2,17 @@
  "app": "TopSpin2",
  "versions": [
   {
+   "version": "1.0.10",
+   "date": "2026-12-18T14:22:13.609Z",
+   "notes": {
+    "ru": "• Обновление: как только вышла новая версия, под кнопкой в верхней панели появляется табличка с тем, что нового, и кнопками «Установить» и «Позже».\n• После обновления ярлык на рабочем столе больше не теряет значок.\n• «Сегодня» и другие периоды сами переходят на новый день в полночь: в окне, открытом с ночи, «Сегодня» больше не показывает вчерашние спины.\n• Инфобокс графика сессии меняет размер за любой край и угол.\n• Английский интерфейс: переведены оставшиеся русские надписи.",
+    "en": "• Updates: as soon as a new version is out, a panel opens under the top-bar button with what's new and Install / Later buttons.\n• The desktop shortcut no longer loses its icon after an update.\n• Today and other periods switch to the new day at midnight: in a window open since the night, Today no longer shows yesterday's spins.\n• The session chart info box resizes by any edge or corner.\n• English interface: the remaining Russian labels are translated."
+   },
+   "url": "https://github.com/ust1222-tech/topspin2-releases/releases/download/v1.0.10/TopSpin2-Setup-1.0.10.exe",
+   "size": 111461921,
+   "sha256": "eb56bc9f7d13ad8d67bdf995b542cbbf80bf7b930cc6d4b1fa9b5d08784859db"
+  },
+  {
    "version": "1.0.9",
    "date": "2026-12-18T12:44:20.192Z",
    "notes": {
