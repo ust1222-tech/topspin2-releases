@@ -2,6 +2,17 @@
  "app": "TopSpin2",
  "versions": [
   {
+   "version": "1.0.9",
+   "date": "2026-12-18T12:44:20.192Z",
+   "notes": {
+    "ru": "HUD в стопке Playground — всегда над тем столом, что на экране.\n• Стол на экране определяется по полосе вкладок окна Playground: HUD сразу переходит к вкладке, которую вы выбрали сами, и к столу, на который клиент переключил вас по ходу.\n• HUD всех столов стопки готов заранее: при смене стола он просто встаёт на место.\n• Бейджи на столе: после выбора бейджа меню сразу закрывается.",
+    "en": "Playground stack HUD always sits over the table on screen.\n• The table on screen is read from the Playground tab strip: the HUD follows a tab you pick yourself and the table the client switches you to when it is your turn.\n• HUDs of all stacked tables are ready in advance: when the table changes, the HUD just moves into place.\n• Badges on the table: the menu closes as soon as you pick a badge."
+   },
+   "url": "https://github.com/ust1222-tech/topspin2-releases/releases/download/v1.0.9/TopSpin2-Setup-1.0.9.exe",
+   "size": 111493599,
+   "sha256": "e3b054c80ee84f5b38af7a3950d9b70c5a79b4b6db040b023670eb0cdf80ca5b"
+  },
+  {
    "version": "1.0.8",
    "date": "2026-12-18T11:31:00.077Z",
    "notes": {
