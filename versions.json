@@ -2,6 +2,17 @@
  "app": "TopSpin2",
  "versions": [
   {
+   "version": "1.0.12",
+   "date": "2026-12-18T19:14:07.371Z",
+   "notes": {
+    "ru": "Hot fix",
+    "en": "Hot fix"
+   },
+   "url": "https://github.com/ust1222-tech/topspin2-releases/releases/download/v1.0.12/TopSpin2-Setup-1.0.12.exe",
+   "size": 111475223,
+   "sha256": "b0608b48ea0782115dd442f7605c68e641a8c501c6d7e013cc363c373d1134bd"
+  },
+  {
    "version": "1.0.11",
    "date": "2026-12-18T18:35:06.438Z",
    "notes": {
