@@ -2,6 +2,17 @@
  "app": "TopSpin2",
  "versions": [
   {
+   "version": "1.0.11",
+   "date": "2026-12-18T18:35:06.438Z",
+   "notes": {
+    "ru": "• Виджет сессии в маленьком окне — как в TopSpin 1: точка статуса, часы и цифры без подписей и кнопок. Старт, стоп, сброс и автотаймер — в меню правой кнопкой мыши.\n• «Утечки» и «Исследование» закрыты, пока работает клиент Winamax или iPoker, и 10 минут после его закрытия: разбор игры — не во время игры.",
+    "en": "• The session widget in a small window looks like in TopSpin 1: a status dot, the clock and numbers without labels or buttons. Start, stop, reset and the auto timer are in the right-click menu.\n• Leaks and Research are closed while the Winamax or iPoker client is running and for 10 minutes after it closes: game review is not for live play."
+   },
+   "url": "https://github.com/ust1222-tech/topspin2-releases/releases/download/v1.0.11/TopSpin2-Setup-1.0.11.exe",
+   "size": 111445254,
+   "sha256": "68d8a058bfb1bfd25f2fab0abe23249d48026f6cd9436c6c29680a8a9fd52d84"
+  },
+  {
    "version": "1.0.10",
    "date": "2026-12-18T14:22:13.609Z",
    "notes": {
