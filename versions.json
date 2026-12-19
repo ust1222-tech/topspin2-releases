@@ -2,6 +2,17 @@
  "app": "TopSpin2",
  "versions": [
   {
+   "version": "1.0.14",
+   "date": "2026-12-19T10:01:53.348Z",
+   "notes": {
+    "ru": "• Виджет сессии больше не уезжает за край экрана при изменении размера и переносе; уже уехавший виджет при открытии возвращается на экран.\n• Полоса импорта раздач больше не перекрывает кнопки верхней панели в узком окне.",
+    "en": "• The session widget no longer slides off the screen when resized or moved; a widget that has already left the screen comes back when opened.\n• The hand import bar no longer covers the top-bar buttons in a narrow window."
+   },
+   "url": "https://github.com/ust1222-tech/topspin2-releases/releases/download/v1.0.14/TopSpin2-Setup-1.0.14.exe",
+   "size": 111475248,
+   "sha256": "d77683f339f2126cdc4e1fc20f0c934522b7534224a9198dca58d1801a21b14b"
+  },
+  {
    "version": "1.0.13",
    "date": "2026-12-19T09:53:55.832Z",
    "notes": {
