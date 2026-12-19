@@ -2,6 +2,17 @@
  "app": "TopSpin2",
  "versions": [
   {
+   "version": "1.0.15",
+   "date": "2026-12-19T19:04:33.519Z",
+   "notes": {
+    "ru": "Исправления HUD и редактора.\n• Стол больше не перестаёт нажиматься: если HUD «застревал» в перетаскивании блока и забирал клики над всем столом, теперь это сбрасывается само через секунду.\n• Редактор HUD: у «Выборка рядом» появился порог «до N» — у статов с большей выборкой мелкая цифра не показывается. У счётчиков (руки и т. п.) выборка больше не дублирует значение.\n• Редактор HUD: позиции героя и соперников теперь как за настоящим столом — с галочкой «Оба соперника» и без неё одинаковые. Без галочки место второго соперника подписано и показано бледнее.",
+    "en": "HUD and editor fixes.\n• A table no longer stops responding to clicks: if the HUD got stuck in a block drag and caught clicks over the whole table, this now resets by itself within a second.\n• HUD editor: “Sample alongside” gets a “to N” threshold — stats with a larger sample don't show the small number. Counters (hands etc.) no longer repeat their value as a sample.\n• HUD editor: hero and opponent positions now match a real table, the same with or without “Both opponents”. Without it the second opponent's seat is labelled and dimmed."
+   },
+   "url": "https://github.com/ust1222-tech/topspin2-releases/releases/download/v1.0.15/TopSpin2-Setup-1.0.15.exe",
+   "size": 111478452,
+   "sha256": "a6867409f9de536e4b2dbd1c92bd12dc2fb97aaa232e5482bc7bd766a1fa81e7"
+  },
+  {
    "version": "1.0.14",
    "date": "2026-12-19T10:01:53.348Z",
    "notes": {
