@@ -2,6 +2,17 @@
  "app": "TopSpin2",
  "versions": [
   {
+   "version": "1.0.16",
+   "date": "2026-12-20T14:25:02.838Z",
+   "notes": {
+    "ru": "HUD в стопке Winamax Playground больше не путает столы.\n• Законченный спин, вместо которого клиент сажает в ту же вкладку следующий, больше не считается закрытой вкладкой — HUD не перескакивает на соседний стол в эти секунды.\n• Реплеер клиента Winamax больше не сбивает HUD: повтор раздачи не принимается за новый стол и не забирает турнир идущего спина.",
+    "en": "Stacked Winamax Playground HUDs no longer mix up tables.\n• When the client seats the next spin in the same tab, that tab is no longer treated as closed, so the HUD doesn't jump to a neighbouring table in those seconds.\n• The Winamax client's own replayer no longer throws the HUD off: a replayed hand is not taken for a new table and doesn't take the running spin's tournament."
+   },
+   "url": "https://github.com/ust1222-tech/topspin2-releases/releases/download/v1.0.16/TopSpin2-Setup-1.0.16.exe",
+   "size": 111485673,
+   "sha256": "a82980395dc4a3dc775a5dd117c984e36e137293f15b7a8fd78541cb7fdde858"
+  },
+  {
    "version": "1.0.15",
    "date": "2026-12-19T19:04:33.519Z",
    "notes": {
