@@ -2,6 +2,17 @@
  "app": "TopSpin2",
  "versions": [
   {
+   "version": "1.0.17",
+   "date": "2026-12-24T09:41:25.050Z",
+   "notes": {
+    "ru": "Начало дня и точный «Мой HUD».\n• «Настройки → Вид → Начало дня»: если играете после полуночи, укажите, например, 06:00 — ночные спины останутся в прежнем дне. Действует на периоды и на отчёты по дням, дням недели и месяцам.\n• «Мой HUD» считает все ваши руки за выбранный период, а не последние 100 000, и показывает HU и постфлоп против фишей.\n• Экспорт всех рук в исходном формате без ограничения по количеству, с выбором числа раздач в одном файле.\n• Коды доната TopSpin 1 принимаются; если перенос не удался, программа предложит его снова.",
+    "en": "Start of day and an accurate My HUD.\n• Settings → View → Start of day: if you play past midnight, set e.g. 06:00 and late-night spins stay in the previous day. Applies to periods and to reports by day, weekday and month.\n• My HUD counts all your hands of the chosen period instead of the last 100,000, and shows heads-up and postflop stats against fish.\n• Export of all hands in the original format with no limit on their number; you choose how many hands go into one file.\n• TopSpin 1 donation codes are accepted; if a transfer fails, the program offers it again."
+   },
+   "url": "https://github.com/ust1222-tech/topspin2-releases/releases/download/v1.0.17/TopSpin2-Setup-1.0.17.exe",
+   "size": 111469241,
+   "sha256": "9fe5c4836e6436237be308f95de3e0330f4f67c3a36cf37f68b5e97b26eb10ae"
+  },
+  {
    "version": "1.0.16",
    "date": "2026-12-20T14:25:02.838Z",
    "notes": {
