@@ -2,6 +2,17 @@
  "app": "TopSpin2",
  "versions": [
   {
+   "version": "1.0.19",
+   "date": "2026-12-26T22:54:39.217Z",
+   "notes": {
+    "ru": "Код доната можно скопировать.\n• «Настройки → Поддержка проекта»: рядом с «Код принят» появилась кнопка «Скопировать код» — чтобы ввести его на другом компьютере или после переустановки Windows.",
+    "en": "You can now copy your donation code.\n• Settings → Support the project: a Copy code button next to “Code accepted”, so you can enter the code on another computer or after reinstalling Windows."
+   },
+   "url": "https://github.com/ust1222-tech/topspin2-releases/releases/download/v1.0.19/TopSpin2-Setup-1.0.19.exe",
+   "size": 111506597,
+   "sha256": "10c42040fccdb69d57d29186a31c1d1809cebfd2bfcc4ffef87e9fb7580a0dbf"
+  },
+  {
    "version": "1.0.18",
    "date": "2026-12-26T17:54:02.403Z",
    "notes": {
