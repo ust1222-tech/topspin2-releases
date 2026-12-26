@@ -2,6 +2,17 @@
  "app": "TopSpin2",
  "versions": [
   {
+   "version": "1.0.18",
+   "date": "2026-12-26T17:54:02.403Z",
+   "notes": {
+    "ru": "Архив историй рук переносит файлы сразу.\n• Импортированные файлы уходят из папки клиента в архив вскоре после запуска программы и после каждого импорта. Раньше первый перенос начинался только через 10 минут работы, и при коротких сеансах файлы копились в папке рума. Файлы, которые менялись в последние 15 минут, по-прежнему ждут.\n• Итог и ошибки переноса записываются в журнал программы.\nДля тех, кто обновляется с 1.0.16, — ещё и новое из 1.0.17:\n• «Настройки → Вид → Начало дня»: если играете после полуночи, ночные спины останутся в прежнем дне.\n• «Мой HUD» считает все ваши руки за выбранный период и показывает HU и постфлоп против фишей.\n• Экспорт всех рук без ограничения, с выбором числа раздач в одном файле.\n• Коды доната TopSpin 1 принимаются.",
+    "en": "The hand history archive moves files right away.\n• Imported files leave the client folder for the archive soon after launch and after every import. Before, the first move started only after 10 minutes of running, so with short sessions files piled up in the room's folder. Files changed within the last 15 minutes still wait.\n• The result and any errors of the move are written to the program log.\nIf you are updating from 1.0.16, you also get what was new in 1.0.17:\n• Settings → View → Start of day: if you play past midnight, late-night spins stay in the previous day.\n• My HUD counts all your hands of the chosen period and shows heads-up and postflop stats against fish.\n• Export of all hands with no limit; you choose how many hands go into one file.\n• TopSpin 1 donation codes are accepted."
+   },
+   "url": "https://github.com/ust1222-tech/topspin2-releases/releases/download/v1.0.18/TopSpin2-Setup-1.0.18.exe",
+   "size": 111502935,
+   "sha256": "4c4d1706fa52c7b9f802bd70997b7934c34cd56afbfc02b473dee6f6ec0b62a0"
+  },
+  {
    "version": "1.0.17",
    "date": "2026-12-24T09:41:25.050Z",
    "notes": {
