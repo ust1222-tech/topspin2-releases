@@ -2,6 +2,17 @@
  "app": "TopSpin2",
  "versions": [
   {
+   "version": "1.0.20",
+   "date": "2026-12-27T23:03:53.534Z",
+   "notes": {
+    "ru": "Копирование статов в редакторе HUD и простая настройка с первого запуска.\n• Редактор HUD: стат копируется в другую ячейку — Ctrl+C и Ctrl+V, кнопки «Копировать» и «Вставить» или перетаскивание с зажатым Ctrl. Delete очищает ячейку, Ctrl+Z и Ctrl+Y отменяют и возвращают правки.\n• Редактор HUD: в списке статов есть и статы ваших HUD, появился поиск по названию. В расширенном режиме блок копируется кнопкой «Дублировать блок».\n• Первый запуск: экран «Где вы играете?» проведёт по шагам — рум, папка с историями рук, импорт, HUD. Папку программа поможет найти.\n• iPoker (RedStar): путь к историям виден в программе, папка ищется кнопкой, истории .xml читаются и из архивов zip.\n• Если добавлены истории другой сети, программа скажет об этом и откроет нужную базу одной кнопкой.\n• Исправлено: архив историй больше не уносит файлы другой сети и не зависает на файлах iPoker с одинаковыми именами.\nДля тех, кто обновляется с 1.0.18, — ещё и новое из 1.0.19:\n• «Настройки → Поддержка проекта»: кнопка «Скопировать код» рядом с «Код принят» — чтобы ввести код доната на другом компьютере.",
+    "en": "Copying stats in the HUD editor and an easy setup from the first launch.\n• HUD editor: copy a stat to another cell with Ctrl+C and Ctrl+V, the Copy and Paste buttons, or by dragging with Ctrl held. Delete clears a cell, Ctrl+Z and Ctrl+Y undo and redo edits.\n• HUD editor: the stat list now includes the stats of your HUDs and has a search by name. In advanced mode, the Duplicate block button copies a whole block.\n• First launch: the “Where do you play?” screen takes you through the steps — room, hand history folder, import, HUD. The program helps you find the folder.\n• iPoker (RedStar): the path to the histories is shown in the program, a button finds the folder, and .xml histories are also read from zip archives.\n• If you add histories of another network, the program tells you and opens the right database with one button.\n• Fixed: the hand history archive no longer moves files of another network or hangs on iPoker files with the same name.\nIf you are updating from 1.0.18, you also get what was new in 1.0.19:\n• Settings → Support the project: a Copy code button next to “Code accepted”, so you can enter your donation code on another computer."
+   },
+   "url": "https://github.com/ust1222-tech/topspin2-releases/releases/download/v1.0.20/TopSpin2-Setup-1.0.20.exe",
+   "size": 111490641,
+   "sha256": "b922a20c5660bb2365985555fa26a1f0181de0bf214e1fae75bcfb2a34187a1e"
+  },
+  {
    "version": "1.0.19",
    "date": "2026-12-26T22:54:39.217Z",
    "notes": {
