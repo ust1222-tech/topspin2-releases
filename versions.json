@@ -2,6 +2,17 @@
  "app": "TopSpin2",
  "versions": [
   {
+   "version": "1.0.22",
+   "date": "2026-12-29T11:43:21.593Z",
+   "notes": {
+    "ru": "Экспорт раздач: старые раздачи, GG и iPoker.\n• Раздачи без исходного текста теперь тоже сохраняются в файл: программа собирает их из данных базы в формате истории рума. Раньше такие раздачи (импортированные прежними версиями, чьих файлов истории уже нет) в файл не попадали.\n• Каждая собранная раздача читается обратно и сверяется с базой: действия, карты и результаты. Итог экспорта показывает, сколько раздач собрано по базе и сколько не сохранено.\n• Экспорт работает и для GG и iPoker. У iPoker несколько турниров сохраняются в папку, по файлу на турнир, как у клиента.\n• У собранных раздач GG и iPoker номера составляет программа: номера рума в базе не хранятся. Раздачи самых ранних версий без записи действий сохраняются, только если найден их исходный текст.\n• Реплеер: у раздачи, открытой из базы, баттон стоит верно и тогда, когда весь стек игрока ушёл в анте.",
+    "en": "Hand export: old hands, GG and iPoker.\n• Hands without their original text can now be saved to a file too: the program rebuilds them from the database in the room's history format. Before, such hands (imported by earlier versions, with their history files gone) were left out.\n• Every rebuilt hand is read back and compared with the database: actions, cards and results. The export result shows how many hands were rebuilt and how many were not saved.\n• Export now works for GG and iPoker as well. For iPoker, several tournaments are saved to a folder, one file per tournament, as the client does.\n• Rebuilt GG and iPoker hands get hand numbers made up by the program: the database does not keep the room's own numbers. Hands from the earliest versions, with no record of the actions, are saved only if their original text is found.\n• Replayer: in a hand opened from the database the button is now in the right place even when a player's whole stack went into the ante."
+   },
+   "url": "https://github.com/ust1222-tech/topspin2-releases/releases/download/v1.0.22/TopSpin2-Setup-1.0.22.exe",
+   "size": 111615236,
+   "sha256": "52f867d75980ee91bf4e318158ae34ed5a98e57f190a21a020ec8b8ff80cb9c3"
+  },
+  {
    "version": "1.0.21",
    "date": "2026-12-29T10:03:05.726Z",
    "notes": {
