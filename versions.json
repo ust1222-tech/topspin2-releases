@@ -2,6 +2,17 @@
  "app": "TopSpin2",
  "versions": [
   {
+   "version": "1.0.23",
+   "date": "2026-12-29T22:38:00.146Z",
+   "notes": {
+    "ru": "HUD в стопке Playground, четырёхцветная колода и размер цифры выборки в HUD.\n• Winamax Playground: HUD в стопке следует за столом на экране и тогда, когда клиент переключает столы сам. Раньше при большом числе столов HUD мог мигать или показывать статы другого стола.\n• Просмотр рук: карты крупнее, и у каждой масти свой цвет — пики серые, червы красные, бубны синие, трефы зелёные. Одинаково во всех темах: на страницах «Все руки», «Отчёты», «Утечки» и в самой раздаче.\n• Редактор HUD: мелкую цифру выборки рядом со статом можно сделать крупнее или мельче — для всего HUD ползунком «Выборка» в строке «Вид HUD», а в расширенном режиме и для отдельной ячейки. Если ползунка нет, включите «Выборка рядом» в расширенном режиме.\n• Обновление больше не убирает значок TopSpin 2, закреплённый на панели задач. Если он уже пропал, закрепите его ещё раз.",
+    "en": "HUD in the Playground stack, a four-colour deck and the size of the sample number in the HUD.\n• Winamax Playground: in a stack, the HUD follows the table on screen even when the client switches tables by itself. Before, with many tables, the HUD could flicker or show another table's stats.\n• Viewing hands: cards are larger, and each suit has its own colour — spades grey, hearts red, diamonds blue, clubs green. The same in every theme: on the “All hands”, “Reports” and “Leaks” pages and in the hand itself.\n• HUD editor: the small sample number next to a stat can be made larger or smaller — for the whole HUD with the “Sample” slider in the “HUD look” row and, in advanced mode, for a single cell. If there is no slider, turn on “Sample alongside” in advanced mode.\n• Updates no longer remove the TopSpin 2 icon pinned to the taskbar. If it is already gone, pin it again."
+   },
+   "url": "https://github.com/ust1222-tech/topspin2-releases/releases/download/v1.0.23/TopSpin2-Setup-1.0.23.exe",
+   "size": 111629321,
+   "sha256": "cbad7776b70e6daf33a6a698e13a514cdb5b5b033dbf0a81b2433e18ab19e907"
+  },
+  {
    "version": "1.0.22",
    "date": "2026-12-29T11:43:21.593Z",
    "notes": {
