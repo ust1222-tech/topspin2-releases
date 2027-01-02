@@ -2,6 +2,17 @@
  "app": "TopSpin2",
  "versions": [
   {
+   "version": "1.0.26",
+   "date": "2027-01-02T18:16:08.508Z",
+   "notes": {
+    "ru": "Запрет на просмотр результатов: закройте их от себя на время.\n• Новая опция в «Настройках», раздел «Запрет результатов». Вы сами выбираете срок: сколько новых спинов или дней не видеть результаты. Опция для тех, кому результат мешает играть.\n• Пока запрет действует, деньги, фишки, BB, ChipEV, места и победы скрыты на всех страницах, во всех базах и в таймере сессии. Кнопка «Показать результаты» их не откроет, перезапуск программы тоже. В верхней строке видно, сколько осталось.\n• Результаты откроются сами, когда срок выйдет или спины будут сыграны. Передумали — запрет можно снять досрочно, но сработает это только через сутки.\n• HUD на столах не меняется, итог отдельной раздачи виден, если её открыть.\n• «Скрыть результаты» теперь прячет и то, что выдавало результат: места и победы, лучший и худший день, Action Profit в сетке рук, порядок строк при сортировке по результату. ChipEV больше не уходит в калькулятор Overdrive.\n• Таймер сессии: если во время игры открыть базу другого рума, столы первого рума больше не начинают в ней новую сессию.",
+    "en": "Results lock: hide your results from yourself for a while.\n• A new option in Settings, section “Results lock”. You choose the term: how many new spins or days you will not see your results. It is for players who find that seeing results gets in the way of their game.\n• While the lock is on, money, chips, BB, ChipEV, places and wins are hidden on every page, in all databases and in the session timer. The “Show results” button does not bring them back, nor does a restart. The top bar shows how much is left.\n• Results open by themselves when the term is over or the spins are played. If you change your mind, you can lift the lock early, but that takes 24 hours.\n• The HUD at the tables does not change, and the result of a single hand is visible when you open it.\n• “Hide results” now also covers what gave the result away: places and wins, the best and worst day, Action Profit in the hand grid, the row order when a list is sorted by result. ChipEV is no longer sent to the Overdrive calculator.\n• Session timer: if you open the database of another room while you play, tables of the first room no longer start a new session in it."
+   },
+   "url": "https://github.com/ust1222-tech/topspin2-releases/releases/download/v1.0.26/TopSpin2-Setup-1.0.26.exe",
+   "size": 111678938,
+   "sha256": "7f87b3c0f3afcdde7ebf308cda7c7e407c06b01b7a36ab167b6e9ae238a9abf4"
+  },
+  {
    "version": "1.0.25",
    "date": "2027-01-02T10:16:25.344Z",
    "notes": {
